@@ -1,0 +1,6 @@
+Bundle-Name: product-rest-api
+Bundle-SymbolicName: com.example.product.api
+Bundle-Version: 1.0.0
+Export-Package:\
+	com.example.product.dto.v1_0,\
+	com.example.product.resource.v1_0

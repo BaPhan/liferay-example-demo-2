@@ -1,0 +1,9 @@
+apiDir: "../product-rest-api/src/main/java"
+apiPackagePath: "com.example.product"
+application:
+    baseURI: "/product-rest"
+    className: "ProductRestApplication"
+    name: "ProductRest"
+author: "PC-BA-1"
+clientDir: "../product-rest-client/src/main/java"
+testDir: "../product-rest-test/src/testIntegration/java"

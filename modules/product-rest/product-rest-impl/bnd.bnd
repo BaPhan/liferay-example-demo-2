@@ -1,0 +1,3 @@
+Bundle-Name: product-rest-impl
+Bundle-SymbolicName: com.example.product.impl
+Bundle-Version: 1.0.0

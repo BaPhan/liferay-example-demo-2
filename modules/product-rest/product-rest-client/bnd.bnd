@@ -1,0 +1,3 @@
+Bundle-Name: product-rest-client
+Bundle-SymbolicName: com.example.product.client
+Bundle-Version: 1.0.0

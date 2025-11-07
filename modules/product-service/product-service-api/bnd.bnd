@@ -1,0 +1,10 @@
+Bundle-Name: product-service-api
+Bundle-SymbolicName: com.example.product.api
+Bundle-Version: 1.0.0
+Export-Package:\
+	com.example.product.exception,\
+	com.example.product.model,\
+	com.example.product.service,\
+	com.example.product.service.persistence
+-check: EXPORTS
+-includeresource: META-INF/service.xml=../product-service-service/service.xml

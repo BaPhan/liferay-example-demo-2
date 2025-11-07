@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!DOCTYPE service-builder PUBLIC "-//Liferay//DTD Service Builder 7.4.0//EN" "http://www.liferay.com/dtd/liferay-service-builder_7_4_0.dtd">
+
+<service-builder package-path="com.example.product">
+    <namespace>Product</namespace>
+
+    <entity name="Product" local-service="true" remote-service="true">
+        <!-- Primary key -->
+        <column name="productId" type="long" primary="true" />
+
+        <!-- Simple fields -->
+        <column name="productName" type="String" />
+        <column name="description" type="String" />
+        <column name="price" type="double" />
+        <column name="category" type="String" />
+        <column name="imageUrl" type="String" />
+        <column name="status" type="int" />
+
+        <!-- Audit fields -->
+        <column name="createDate" type="Date" />
+        <column name="modifiedDate" type="Date" />
+    </entity>
+</service-builder>

@@ -1,0 +1,4 @@
+Bundle-Name: user-crud-api
+Bundle-SymbolicName: com.user.api
+Bundle-Version: 1.0.0
+Liferay-Configuration-Path: /configuration
